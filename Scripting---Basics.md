@@ -2,7 +2,7 @@ ActionScript is a programming language that allows you to add complex
 logic and functionality to Adobe Animate creatives — from loading dynamic data,
 adding playback controls, and adding interactivity like mouse hover, clicks, or key press.
 
-> For further reading: https://helpx.adobe.com/animate/using/actionscript.html
+> Check out the official **[Adobe Animate User Guide](https://helpx.adobe.com/animate/using/actionscript.html)**.
 
 For this documentation, you are expected to be already familiar with Adobe Animate
 and have a programming background or at least be able to understand basic programming syntax.
@@ -29,23 +29,29 @@ Press <kbd>F9</kbd> or right click the keyframe and select actions to open the p
 	</figcaption>
 </figure>
 
-## Writing basic actions
-
 There are 2 ways to add actions in your project, you can either click <kbd>Add using wizard</kbd>
 and use presets built in Animate, or write your own code. We will not explore the code wizard
 in this document as there is a more detailed explanation in the [Adobe Animate User Guide](https://helpx.adobe.com/animate/using/actionscript.html).
 
+**Now let's write some code :fire: .**
+
+<br/><hr/><br/>
+
+## Understanding scope and context
+
 Before we start, we need to understand scope. **Scope is basically the context in which
-our code or script runs in.** For example, all actions in a layer runs in the context of
-the timeline in which the layer is in.
+our code or action runs in.** By default, all actions in a layer runs in the context of 
+the timeline in which the layer is in. This means that the scope of that action contains
+all the symbols, objects, and frames in that timeline.
 
-In our example above, the actions will run in the context on the main timeline of our project.
-If you create a layer with actions inside a Symbol, it will run in the context of that symbol.
-The context can be accessed using the **`this`** object.
+In our example above, the actions will have access to the main timeline of our project.
+If you create a layer with actions inside a Symbol (MovieClip, Graphic, or Button),
+it will only have access to the timeline of that specific Symbol.
+The timelime context can be accessed using the `this` object.
 
-*It seems complicated, but it will make sense. Bear with me.*
+> The `this` object is a just a variable containing the current timeline the action resides in.
 
-### Starting and stopping playback
+## Starting and stopping playback
 
 To start or stop the timeline playback. Use `play()` and `stop()`.
 
@@ -59,7 +65,7 @@ But if the layer is inside a Movie Clip, it will only affect the timeline of tha
 The code will also only run in that specific frame, so if `this.stop()` is in frame 36, the creative
 will stop at frame 36.
 
-### Jumping to a specific frame
+## Jumping to a specific frame
 
 Sometimes, we want to jump to a specific frame such as when we want to loop a creative.
 To do that use `gotoAndPlay(frameNumber)` or `gotoAndStop(frameNumber)`.
@@ -72,7 +78,7 @@ this.gotoAndStop(25) // will jump to frame 24 and stop playing
 this.gotoAndPlay(25) // will jump to frame 24 and continue playing from there
 ```
 
-### Adding mouse interaction 
+## Adding mouse interaction 
 
 To add events to the current context, use `addEventListener(eventName, handler)`.
 The handler should be a function which contains the code that will run when
@@ -97,7 +103,7 @@ this.addEventListener('mouseover', function () {
 });
 ```
 
-**Spoiler alert. The code above does not work 😢.** 
+**Spoiler alert. The code above does not work :cry: .** 
 This is because you can't use the `this` keyword inside a function.
 
 > You can use `this` inside functions actually, but it will not refer to the current context.
@@ -120,4 +126,7 @@ this.addEventListener('mouseover', function () {
 });
 ```
 
+## Advanced concepts
 
+Learn how to add multiple interactive elements, instances, 
+labels, and more in the [next reading](Scripting---Advanced.md).
