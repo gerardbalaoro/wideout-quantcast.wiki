@@ -22,7 +22,7 @@ you like. Make sure that the type is set to `Name`.
 
 <p align="center" >
 	<figure align="center">
-		<img src="images/properties-frame-label.png" alt="Properties panel, Frame tab">
+		<img src="images/properties-frame-label.png" alt="Properties panel, Frame tab"><br/>
 		<figcaption>
 			<small><b>Setting label "start" for a specific keyframe</b></small>
 		</figcaption>
@@ -63,7 +63,7 @@ Simply click the symbol in your stage, in the <kbd>Properties</kbd> panel, go to
 
 <p align="center" >
 	<figure align="center">
-		<img src="images/properties-object-instance.png" alt="Poperties panel, object tab">
+		<img src="images/properties-object-instance.png" alt="Poperties panel, object tab"><br/>
 		<figcaption>
 			<small><b>Setting "playButton" as the instance name of the "Play_Button" symbol</b></small>
 		</figcaption>
