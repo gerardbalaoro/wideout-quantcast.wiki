@@ -1,0 +1,125 @@
+# ActionScript in Adobe Animate
+
+ActionScript is a programming language that allows you to add complex
+logic and functionality to Adobe Animate creatives — from loading dynamic data,
+adding playback controls, and adding interactivity like mouse hover, clicks, or key press.
+
+> For further reading: https://helpx.adobe.com/animate/using/actionscript.html
+
+For this documentation, you are expected to be already familiar with Adobe Animate
+and have a programming background or at least be able to understand basic programming syntax.
+
+## Using the actions panel
+
+To get started, create a layer with keyframe or a blank keyframe on your timeline.
+The position of the keyframe will determine when the code or action will execute.
+
+<figure align="center">
+	<img src="images/new-actions-layer.png" alt="New Actions Layer">
+	<figcaption>
+		<b>New layer named 'Actions' with keyframe on frame 1.</b><br/>
+		The script inside this keyframe will run in the beginning.
+	</figcaption>
+</figure>
+
+Press <kbd>F9</kbd> or right click the keyframe and select actions to open the panel.
+
+<figure align="center">
+	<img src="images/actions-panel-editor.png" alt="Actions Panel Editor">
+	<figcaption>
+		<b>Inside the Actions Panel.</b>
+	</figcaption>
+</figure>
+
+## Writing basic actions
+
+There are 2 ways to add actions in your project, you can either click <kbd>Add using wizard</kbd>
+and use presets built in Animate, or write your own code. We will not explore the code wizard
+in this document as there is a more detailed explanation in the [Adobe Animate User Guide](https://helpx.adobe.com/animate/using/actionscript.html).
+
+Before we start, we need to understand scope. **Scope is basically the context in which
+our code or script runs in.** For example, all actions in a layer runs in the context of
+the timeline in which the layer is in.
+
+In our example above, the actions will run in the context on the main timeline of our project.
+If you create a layer with actions inside a Symbol, it will run in the context of that symbol.
+The context can be accessed using the **`this`** object.
+
+*It seems complicated, but it will make sense. Bear with me.*
+
+### Starting and stopping playback
+
+To start or stop the timeline playback. Use `play()` and `stop()`.
+
+```js
+this.stop() // will stop playback at the current frame
+this.play() // will start or resume playback at the current frame
+```
+
+Remember that if the code is in a layer in the main timeline, it will affect only the main timeline.
+But if the layer is inside a Movie Clip, it will only affect the timeline of that Movie Clip.
+The code will also only run in that specific frame, so if `this.stop()` is in frame 36, the creative
+will stop at frame 36.
+
+### Jumping to a specific frame
+
+Sometimes, we want to jump to a specific frame such as when we want to loop a creative.
+To do that use `gotoAndPlay(frameNumber)` or `gotoAndStop(frameNumber)`.
+
+Since Adobe Animate uses EaselJS to run animations, all timelines start at frame 0.
+So remember to always deduct 1 to the frame you want to jump to.
+
+```js
+this.gotoAndStop(25) // will jump to frame 24 and stop playing
+this.gotoAndPlay(25) // will jump to frame 24 and continue playing from there
+```
+
+### Adding mouse interaction 
+
+To add events to the current context, use `addEventListener(eventName, handler)`.
+The handler should be a function which contains the code that will run when
+the event happens.
+
+```js
+this.addEventListener('click', function () {
+  // When the creative or Symbol is clicked,
+  // quantcast.com will open in a new tab
+  window.open('https://quantcast.com', '_blank');
+});
+```
+
+**What if we want to jump to a specific frame on mouse events?**
+Logically, we should be able to do this.
+
+```js
+this.addEventListener('mouseover', function () {
+  // When user hovers over the creative or Symbol,
+  // go back to frame 1 and replay the creative
+  this.gotoAndPlay(0); // THIS WILL NOT WORK
+});
+```
+
+**Spoiler alert. The code above does not work 😢.** 
+This is because you can't use the `this` keyword inside a function.
+
+> You can use `this` inside functions actually, but it will not refer to the current context.
+> To explain, we'd have to go through complicated programming concepts so just trust me.
+
+**So what do we do?**
+There's a work around, we can pass in the current context to a
+temporary variable that we can use inside the function.
+
+```js
+var _this = this; 
+// Now the context is accessible using `_this`.
+// The variable can be named anything, it can contain alphanumeric character and underscores,
+// as long as it doesn't start with a number or contain spaces.
+
+this.addEventListener('mouseover', function () {
+  // When user hovers over the creative or Symbol,
+  // go back to frame 1 and replay the creative
+  _this.gotoAndPlay(0); // THIS WORKS NOW!!!
+});
+```
+
+
