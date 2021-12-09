@@ -12,22 +12,28 @@ and have a programming background or at least be able to understand basic progra
 To get started, create a layer with keyframe or a blank keyframe on your timeline.
 The position of the keyframe will determine when the code or action will execute.
 
-<figure align="center">
-	<img src="images/new-actions-layer.png" alt="New Actions Layer">
-	<figcaption>
-		<b>New layer named 'Actions' with keyframe on frame 1.</b><br/>
-		The script inside this keyframe will run in the beginning.
-	</figcaption>
-</figure>
+<p align="center">
+	<figure>
+		<img src="images/new-actions-layer.png" alt="New Actions Layer">
+		<figcaption>
+			<b>New layer named 'Actions' with keyframe on frame 1.</b><br/>
+			The script inside this keyframe will run in the beginning.
+		</figcaption>
+	</figure>
+</p>
+
+<br/>
 
 Press <kbd>F9</kbd> or right click the keyframe and select actions to open the panel.
 
-<figure align="center">
-	<img src="images/actions-panel-editor.png" alt="Actions Panel Editor">
-	<figcaption>
-		<b>Inside the Actions Panel.</b>
-	</figcaption>
-</figure>
+<p align="center">
+	<figure align="center">
+		<img src="images/actions-panel-editor.png" alt="Actions Panel Editor">
+		<figcaption>
+			<b>Inside the Actions Panel.</b>
+		</figcaption>
+	</figure>
+</p>
 
 There are 2 ways to add actions in your project, you can either click <kbd>Add using wizard</kbd>
 and use presets built in Animate, or write your own code. We will not explore the code wizard
@@ -51,6 +57,8 @@ The timelime context can be accessed using the `this` object.
 
 > The `this` object is a just a variable containing the current timeline the action resides in.
 
+<br/>
+
 ## Starting and stopping playback
 
 To start or stop the timeline playback. Use `play()` and `stop()`.
@@ -65,6 +73,8 @@ But if the layer is inside a Movie Clip, it will only affect the timeline of tha
 The code will also only run in that specific frame, so if `this.stop()` is in frame 36, the creative
 will stop at frame 36.
 
+<br/>
+
 ## Jumping to a specific frame
 
 Sometimes, we want to jump to a specific frame such as when we want to loop a creative.
@@ -77,6 +87,8 @@ So remember to always deduct 1 to the frame you want to jump to.
 this.gotoAndStop(25) // will jump to frame 24 and stop playing
 this.gotoAndPlay(25) // will jump to frame 24 and continue playing from there
 ```
+
+<br/>
 
 ## Adding mouse interaction 
 
@@ -126,7 +138,9 @@ this.addEventListener('mouseover', function () {
 });
 ```
 
+<br/>
+
 ## Advanced concepts
 
 Learn how to add multiple interactive elements, instances, 
-labels, and more in the [next reading](Scripting---Advanced.md).
+labels, and more in the [next reading](Scripting:--Advanced.md).
