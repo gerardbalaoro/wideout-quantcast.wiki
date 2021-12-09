@@ -2,7 +2,7 @@ Dynamic carousel pulls the carousel from a JSON file either locally hosted or on
 The usual setup during development is bundling the dynamic data (JSON and carousel images)
 with each creative unit before sending them to the client to upload to their CDN.
 
-To start, download and open the **[Dynamic Carousel Template](https://github.com/gerardbalaoro/wideout-quantcast/raw/develop/templates/Carousel_Dynamic_Template.zip)**.
+To start, download and open the **[Dynamic Carousel Template](../../raw/develop/templates/Carousel_Dynamic_Template.zip)**.
 
 ## Preparing the files
 
@@ -53,7 +53,7 @@ The **`products`** node is an array that contains JSON objects that describe a p
 
 If your carousel does not have a description, you can safely remove that line. To add more products, simply add a new object in the array separated by comma. Make sure the last item does not have a comma.
 
-```json
+```jsonc
 "products": [
   {
 	"title": "Low impact. Colorful, minimalist styles that flow with intention.",
