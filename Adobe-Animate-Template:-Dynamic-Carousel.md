@@ -2,7 +2,7 @@ Dynamic carousel pulls the carousel from a JSON file either locally hosted or on
 The usual setup during development is bundling the dynamic data (JSON and carousel images)
 with each creative unit before sending them to the client to upload to their CDN.
 
-To start, download and open the **[Dynamic Carousel Template](https://github.com/gerardbalaoro/wideout-quantcast/templates/Carousel_Dynamic_Template.zip)**.
+To start, download and open the **[Dynamic Carousel Template](https://github.com/gerardbalaoro/wideout-quantcast/raw/develop/templates/Carousel_Dynamic_Template.zip)**.
 
 ## Preparing the files
 
