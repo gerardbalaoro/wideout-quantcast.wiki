@@ -1,5 +1,3 @@
-# ActionScript in Adobe Animate
-
 ActionScript is a programming language that allows you to add complex
 logic and functionality to Adobe Animate creatives — from loading dynamic data,
 adding playback controls, and adding interactivity like mouse hover, clicks, or key press.
