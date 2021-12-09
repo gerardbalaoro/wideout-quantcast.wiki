@@ -1,4 +1,4 @@
-[← **Scripting: Basics**](./Adobe-Animate-Scripting:-Symbol-Instances)
+[← **Scripting: Basics**](./Adobe-Animate-Scripting:-Basics)
 
 <hr/>
 <br/>
