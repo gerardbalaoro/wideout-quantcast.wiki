@@ -160,4 +160,4 @@ this.addEventListener('mouseover', function () {
 <hr/>
 
 
-[→ **Sripting: Advanced Concepts**](./Adobe-Animate-Scripting:-Advanced-Concepts)
+[→ **Scripting: Advanced Concepts**](./Adobe-Animate-Scripting:-Advanced-Concepts)
