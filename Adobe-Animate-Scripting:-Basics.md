@@ -14,7 +14,7 @@ The position of the keyframe will determine when the code or action will execute
 
 <p align="center">
 	<figure align="center">
-		<img src="images/new-actions-layer.png" alt="New Actions Layer">
+		<img src="images/new-actions-layer.png" alt="New Actions Layer"><br/>
 		<figcaption align="center">
 			<small><b>New layer named 'Actions' with keyframe on frame 1.</b><br/>
 			The script inside this keyframe will run in the beginning.</small>
@@ -28,7 +28,7 @@ Press <kbd>F9</kbd> or right click the keyframe and select actions to open the p
 
 <p align="center" >
 	<figure align="center">
-		<img src="images/actions-panel-editor.png" alt="Actions Panel Editor">
+		<img src="images/actions-panel-editor.png" alt="Actions Panel Editor"><br/>
 		<figcaption>
 			<small><b>Code editor in the Actions Panel</b></small>
 		</figcaption>
