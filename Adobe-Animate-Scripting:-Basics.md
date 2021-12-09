@@ -13,11 +13,11 @@ To get started, create a layer with keyframe or a blank keyframe on your timelin
 The position of the keyframe will determine when the code or action will execute.
 
 <p align="center">
-	<figure>
+	<figure align="center">
 		<img src="images/new-actions-layer.png" alt="New Actions Layer">
-		<figcaption>
-			<b>New layer named 'Actions' with keyframe on frame 1.</b><br/>
-			The script inside this keyframe will run in the beginning.
+		<figcaption align="center">
+			<small><b>New layer named 'Actions' with keyframe on frame 1.</b><br/>
+			The script inside this keyframe will run in the beginning.</small>
 		</figcaption>
 	</figure>
 </p>
@@ -26,11 +26,11 @@ The position of the keyframe will determine when the code or action will execute
 
 Press <kbd>F9</kbd> or right click the keyframe and select actions to open the panel.
 
-<p align="center">
+<p align="center" >
 	<figure align="center">
 		<img src="images/actions-panel-editor.png" alt="Actions Panel Editor">
 		<figcaption>
-			<b>Inside the Actions Panel.</b>
+			<small><b>Code editor in the Actions Panel</b></small>
 		</figcaption>
 	</figure>
 </p>
@@ -92,7 +92,7 @@ this.gotoAndPlay(25) // will jump to frame 24 and continue playing from there
 
 ## Adding mouse interaction 
 
-To add events to the current context, use `addEventListener(eventName, handler)`.
+To add events to the current timeline, use `addEventListener(eventName, handler)`.
 The handler should be a function which contains the code that will run when
 the event happens.
 
@@ -104,10 +104,26 @@ this.addEventListener('click', function () {
 });
 ```
 
+It is usually recommended that all `addEventListener` function calls be
+executed in the first frame, so the interactivity is enabled from the 
+beginning of the animation.
+
+You can also listen for other mouse events, such as:
+
+- **`click`** — occurs when element is clicked
+- **`dblclick`** — occurs when element is double-clicked
+- **`mouseover`** — occurs when mouse is currently over an element
+- **`mouseout`** — occurs when mouse leaves an element's bounds
+- **`mouseenter`** — occurs when mouse enters an element's bounds
+
+> For `mouseover` events, Animate requires that this code must be
+> excecuted first: `stage.enableMouseOver()`.
+
 **What if we want to jump to a specific frame on mouse events?**
 Logically, we should be able to do this.
 
 ```js
+stage.enableMouseOver();
 this.addEventListener('mouseover', function () {
   // When user hovers over the creative or Symbol,
   // go back to frame 1 and replay the creative
@@ -118,7 +134,7 @@ this.addEventListener('mouseover', function () {
 **Spoiler alert. The code above does not work :cry: .** 
 This is because you can't use the `this` keyword inside a function.
 
-> You can use `this` inside functions actually, but it will not refer to the current context.
+> You can use `this` inside functions actually, but it will not refer to context of the timeline.
 > To explain, we'd have to go through complicated programming concepts so just trust me.
 
 **So what do we do?**
@@ -127,10 +143,11 @@ temporary variable that we can use inside the function.
 
 ```js
 var _this = this; 
-// Now the context is accessible using `_this`.
+// Now the context of the timeline is accessible using `_this`.
 // The variable can be named anything, it can contain alphanumeric character and underscores,
 // as long as it doesn't start with a number or contain spaces.
 
+stage.enableMouseOver();
 this.addEventListener('mouseover', function () {
   // When user hovers over the creative or Symbol,
   // go back to frame 1 and replay the creative
@@ -139,8 +156,8 @@ this.addEventListener('mouseover', function () {
 ```
 
 <br/>
+<br/>
+<hr/>
 
-## Advanced concepts
 
-Learn how to add multiple interactive elements, instances, 
-labels, and more in the [next reading](Scripting:--Advanced.md).
+[→ **Sripting: Advanced Concepts**](./Adobe-Animate-Scripting:-Advanced-Concepts)
