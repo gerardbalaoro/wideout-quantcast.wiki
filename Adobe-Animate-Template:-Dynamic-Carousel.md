@@ -2,7 +2,11 @@ Dynamic carousel pulls the carousel from a JSON file either locally hosted or on
 The usual setup during development is bundling the dynamic data (JSON and carousel images)
 with each creative unit before sending them to the client to upload to their CDN.
 
-To start, download and open the **[Dynamic Carousel Template](../../raw/develop/templates/Carousel_Dynamic_Template.zip)**.
+To start, download and open the
+<a href="../../raw/develop/templates/Carousel_Dynamic_Template.zip" download>Dynamic Carousel Template</a>.
+
+You should also download and install [Teseve](./Tools#Teseve) to preview
+your HTML files as the creatives will not work when opened directly.
 
 <br/>
 
@@ -91,7 +95,7 @@ The **Carousel_Actions** layer contains two keyframes with the following labels.
 
 - **`carousel_load`** — This must be placed in the first frame as it is reponsible
 for loading all dynamic data (JSON, images, and fonts), adding items to the carousel,
-and setting up the the carousel in general. This also prevents the creative from
+and setting up the carousel in general. This also prevents the creative from
 playing until all resources are loaded successfully.
 - **`carousel_play`** - This can be placed in any frame after **`carousel_load`**.
 This begins the carousel autoplay.
@@ -143,7 +147,10 @@ options on which values to put in.
 ## Editing the navigation dots
 
 You can edit the **Carousel_Dots** symbol in the **Carousel_Navigation** layer to
-make general edits on **all** the dots such as resizing or positioning. 
+make general edits on **all** the dots such as resizing or moving. 
+
+**TIP:** When moving the dots, you can use the cross "+" on the center of the object
+to as an alignment guide.
 
 Don't worry if the number of dots doesn't match the number of items you set.
 Those are just placeholders meant as a guide. Dots are created on the fly based on the 
@@ -156,10 +163,14 @@ and shape of the dots. The first ("normal") frame is the default style. The seco
 frame is what it looks like when the item is selected or when you hover over the dot. 
 **Note that editing one dot will update them all**.
 
+<br/>
+
 > In the top most layer of the symbols, there are guide layers that
 > tell you what to go in that timeline. For example, **`DO_NOT_EDIT_HERE`** means you
 > probably shouldn't modify anything there and double click the symbol again.
 >  **`TRANSFORM_ONLY`** means that you're only allowed to resize, rotate, and move the elements.
+
+<br/>
 
 :exclamation: If you changed the size and shape of the dot, make sure to update the **`dotHeight`**
 and **`dotWidth`** in the **`settings`** variable in the **`carousel_load`** actions. Not doing so
@@ -169,7 +180,6 @@ the colors.
 <br/>
 
 ## Editing the carousel items
-
 
 You can edit the **Carousel_Container** symbol in the **Carousel_Area** layer to
 make general edits on **all** the dots such as resizing or positioning.
@@ -200,7 +210,28 @@ Make sure to leave the first few frames (1-10) untouched or at least they should
 the "active" state of the item when it's visible. This is done to make animate show
 the item in the correct place while editing in the main timeline.
 
-### Editing text style
+### Editing carousel image
+
+You may also edit the position and scale of the image. 
+
+From the **Carousel_Item** symbol (where you edit the animation),
+go inside the **Image_Container** symbol (the gray box). Here, you
+may add a mask for the image in case you want to crop it. If not,
+double click the box again to go inside the **Carousel_Image** symbol
+in the **`DO_NOT_EDIT_HERE`** layer. Here you can reposition and resize
+the image container.
+
+By the default, the image would be resized to fit in the box. If you
+wish to change this, head back over to the **`carousel_load`** actions,
+and under the **`settings`** variable, change the value of the **`imageSize`**
+property. You choose different options:
+- **fit** — Fit the image within the gray box
+- **fill** — Fill the gray box with the image, this may cause the image to overflow
+outside the gray box in which you should add a mask in the **Image_Container** symbol
+to crop the image.
+- **stretch** — Stretch the image to fill the gray box
+
+### Editing carousel text
 
 To add, remove, or edit text fields. Simply double click and enter the **Text_Container** symbol.
 Here, you'll find layers that each contain a text object. Clicking any of them and
