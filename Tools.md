@@ -10,7 +10,7 @@ This will add play / pause controls, frame by frame navigation,
 and screenshot and recoding features.
 
 To install,
-<a href="../../raw/develop/animate-devtools/dist/animate-devtools.zip" download>download the extension</a>
+<a href="../raw/develop/animate-devtools/dist/animate-devtools.zip" download>download the extension</a>
 and extract it in a safe folder.
 
 Go to your [chrome extensions page](chrome://extensions), and enable **`Developer mode`**
