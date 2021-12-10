@@ -8,7 +8,7 @@ for Quantcast. I hope this will be useful for future developes.
 Tutorials and templates for Adobe Animate
 - [Scripting: Basics](./Adobe-Animate-Scripting:-Basics)
 - [Scripting: Advanced Concepts](./Adobe-Animate-Scripting:-Advanced-Concepts)
-- [Template: Interactive-Carousel](./Adobe-Animate-Template:-Interactive-Carousel)
+- [Template: Interactive Carousel](./Adobe-Animate-Template:-Interactive-Carousel)
 - [Template: Dynamic Carousel](./Adobe-Animate-Template:-Dynamic-Carousel)
 
 ### [Tools](./Tools)
