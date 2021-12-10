@@ -1,5 +1,5 @@
 To start, download and open the
-<a href="../../raw/develop/templates/Carousel_Interactive_Template.zip" download>Interactive Carousel Template</a>.
+<a href="../raw/develop/templates/Carousel_Interactive_Template.zip" download>Interactive Carousel Template</a>.
 
 
 <br/>
