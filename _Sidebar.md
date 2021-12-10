@@ -7,9 +7,11 @@ Tutorials and templates for Adobe Animate
 - [Template: Interactive Carousel](./Adobe-Animate-Template:-Interactive-Carousel)
 - [Template: Dynamic Carousel](./Adobe-Animate-Template:-Dynamic-Carousel)
 
-### [Tools](./Tools)
+### Tools
 Collection of tools and applications
 that I found useful during development
+- [Adobe Animate Developer Tools](./Adobe-Animate-DevTools)
+- [Tèsèvè — Static Web Server](./Teseve)
 
 ### Others
 - [Template: Creative Preview / Demo HTML]()
