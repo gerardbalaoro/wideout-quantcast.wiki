@@ -3,7 +3,7 @@ The usual setup during development is bundling the dynamic data (JSON and carous
 with each creative unit before sending them to the client to upload to their CDN.
 
 To start, download and open the
-<a href="../../raw/develop/templates/Carousel_Dynamic_Template.zip" download>Dynamic Carousel Template</a>.
+<a href="../raw/develop/templates/Carousel_Dynamic_Template.zip" download>Dynamic Carousel Template</a>.
 
 You should also download and install [Teseve](./Tools#Teseve) to preview
 your HTML files as the creatives will not work when opened directly.
