@@ -110,11 +110,11 @@ beginning of the animation.
 
 You can also listen for other mouse events, such as:
 
-- **`click`** — occurs when element is clicked
-- **`dblclick`** — occurs when element is double-clicked
-- **`mouseover`** — occurs when mouse is currently over an element
-- **`mouseout`** — occurs when mouse leaves an element's bounds
-- **`mouseenter`** — occurs when mouse enters an element's bounds
+- **`click`** — Occurs when element is clicked
+- **`dblclick`** — Occurs when element is double-clicked
+- **`mouseover`** — Occurs when mouse is currently over an element
+- **`mouseout`** — Occurs when mouse leaves an element's bounds
+- **`mouseenter`** — Occurs when mouse enters an element's bounds
 
 > For `mouseover` events, Animate requires that this code must be
 > excecuted first: `stage.enableMouseOver()`.
