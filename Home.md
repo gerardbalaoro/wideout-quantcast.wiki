@@ -15,7 +15,7 @@ Tutorials and templates for Adobe Animate
 Collection of tools and applications
 that I found useful during development
 - [Adobe Animate Developer Tools](./Adobe-Animate-DevTools)
-- [Tèsèvè — Static Web Server](./Adobe-Animate-Teseve)
+- [Tèsèvè — Static Web Server](./Teseve)
 
 ### Others
-- [Template: Creative Preview / Demo HTML]()
+- [Template: Creative Preview / Demo HTML](./Template:-Creative-Preview)

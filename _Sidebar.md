@@ -14,4 +14,4 @@ that I found useful during development
 - [Tèsèvè — Static Web Server](./Teseve)
 
 ### Others
-- [Template: Creative Preview / Demo HTML]()
+- [Template: Creative Preview / Demo HTML](./Template:-Creative-Preview)
