@@ -8,7 +8,9 @@ This is a modified template for the creative preview / client review page.
 ### How to use
 
 Before anything else, download
-<a href="../raw/develop/templates/creativepreview/demo.html" download>the template</a>.
+<a href="../raw/develop/templates/creativepreview/demo.html" target="_blank" download>the template</a>.
+
+> If the link does not trigger a download, right-click the page and save as "demo.html"
 
 Open the file in your preferred editor to add, remove, and update the creative list.
 The only thing you need to modify are these parts of the code conveniently location
